@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rate-index"
+version = "0.1.0"
+description = "A fair price with a confidence band from sparse, aging quotes: freight lanes and GPU capacity"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Ryan Shankar"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+rate-index = "rateindex.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rateindex*"]

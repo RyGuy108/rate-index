@@ -1,0 +1,6 @@
+gpu,provider,market,hours,interruptions
+H100,cloud-a,spot,4000,14
+H100,cloud-b,spot,1500,25
+H100,neocloud-c,spot,900,78
+A100,cloud-a,spot,3000,24
+A100,neocloud-c,spot,40,0

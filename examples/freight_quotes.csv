@@ -1,0 +1,133 @@
+origin,destination,equipment,total_usd,miles,at,source
+"Los Angeles, CA","Phoenix, AZ",flatbed,1160.0,372,2026-10-24T15:55:39Z,tender
+"Los Angeles, CA","Phoenix, AZ",flatbed,1060.0,372,2026-11-01T07:59:06Z,bid
+"Los Angeles, CA","Phoenix, AZ",flatbed,1200.0,372,2026-11-07T19:24:57Z,bid
+"Houston, TX","Atlanta, GA",van,1580.0,789,2026-11-15T04:13:47Z,bid
+"Chicago, IL","Dallas, TX",van,1720.0,967,2026-11-15T11:46:26Z,bid
+"Dallas, TX","Atlanta, GA",van,1720.0,781,2026-11-15T22:12:06Z,tender
+"Dallas, TX","Atlanta, GA",van,1540.0,781,2026-11-16T06:54:31Z,tender
+"Chicago, IL","Dallas, TX",van,1720.0,967,2026-11-16T09:01:49Z,spot board
+"Chicago, IL","Dallas, TX",van,1720.0,967,2026-11-16T10:21:44Z,spot board
+"Dallas, TX","Atlanta, GA",van,1760.0,781,2026-11-16T14:31:19Z,spot board
+"Dallas, TX","Atlanta, GA",van,1720.0,781,2026-11-16T21:04:47Z,spot board
+"Chicago, IL","Dallas, TX",van,1560.0,967,2026-11-16T21:31:06Z,tender
+"Chicago, IL","Dallas, TX",van,1870.0,967,2026-11-17T14:42:14Z,tender
+"Los Angeles, CA","Phoenix, AZ",flatbed,1080.0,372,2026-11-17T16:34:27Z,bid
+"Chicago, IL","Dallas, TX",van,1720.0,967,2026-11-17T23:54:37Z,tender
+"Chicago, IL","Dallas, TX",van,1700.0,967,2026-11-18T00:10:26Z,spot board
+"Los Angeles, CA","Phoenix, AZ",flatbed,1130.0,372,2026-11-18T12:09:57Z,bid
+"Houston, TX","Atlanta, GA",van,1640.0,789,2026-11-18T13:11:22Z,bid
+"Houston, TX","Atlanta, GA",van,1410.0,789,2026-11-19T01:07:02Z,spot board
+"Chicago, IL","Dallas, TX",van,1830.0,967,2026-11-19T04:45:07Z,spot board
+"Chicago, IL","Dallas, TX",van,1860.0,967,2026-11-19T09:47:34Z,bid
+"Dallas, TX","Atlanta, GA",van,1790.0,781,2026-11-19T17:14:44Z,tender
+"Chicago, IL","Dallas, TX",van,1700.0,967,2026-11-19T18:14:40Z,bid
+"Dallas, TX","Atlanta, GA",van,1720.0,781,2026-11-19T18:34:35Z,bid
+"Chicago, IL","Dallas, TX",van,1790.0,967,2026-11-19T18:46:38Z,bid
+"Chicago, IL","Dallas, TX",van,1670.0,967,2026-11-20T02:31:40Z,bid
+"Houston, TX","Atlanta, GA",van,1520.0,789,2026-11-20T08:51:32Z,spot board
+"Dallas, TX","Atlanta, GA",van,1540.0,781,2026-11-20T14:42:58Z,spot board
+"Houston, TX","Atlanta, GA",van,1600.0,789,2026-11-21T02:09:46Z,bid
+"Chicago, IL","Dallas, TX",van,1900.0,967,2026-11-21T10:07:57Z,bid
+"Dallas, TX","Houston, TX",reefer,800.0,239,2026-11-21T23:58:17Z,spot board
+"Dallas, TX","Houston, TX",reefer,810.0,239,2026-11-22T01:21:49Z,bid
+"Los Angeles, CA","Phoenix, AZ",flatbed,1170.0,372,2026-11-22T02:12:40Z,bid
+"Los Angeles, CA","Phoenix, AZ",flatbed,1150.0,372,2026-11-22T03:01:26Z,bid
+"Dallas, TX","Houston, TX",reefer,800.0,239,2026-11-22T03:49:52Z,bid
+"Dallas, TX","Atlanta, GA",van,1700.0,781,2026-11-22T05:22:13Z,spot board
+"Dallas, TX","Atlanta, GA",van,1670.0,781,2026-11-22T15:03:57Z,bid
+"Dallas, TX","Atlanta, GA",van,1610.0,781,2026-11-23T15:14:13Z,bid
+"Los Angeles, CA","Phoenix, AZ",flatbed,1130.0,372,2026-11-23T19:19:59Z,tender
+"Dallas, TX","Houston, TX",reefer,780.0,239,2026-11-24T01:24:20Z,tender
+"Dallas, TX","Atlanta, GA",van,1810.0,781,2026-11-24T08:12:22Z,bid
+"Dallas, TX","Atlanta, GA",van,1860.0,781,2026-11-24T13:26:08Z,spot board
+"Dallas, TX","Atlanta, GA",van,1650.0,781,2026-11-25T00:26:47Z,bid
+"Dallas, TX","Atlanta, GA",van,1670.0,781,2026-11-25T08:11:48Z,spot board
+"Houston, TX","Atlanta, GA",van,1660.0,789,2026-11-25T11:29:35Z,spot board
+"Dallas, TX","Atlanta, GA",van,1580.0,781,2026-11-25T14:54:09Z,tender
+"Dallas, TX","Houston, TX",reefer,810.0,239,2026-11-25T16:05:36Z,tender
+"Dallas, TX","Houston, TX",reefer,830.0,239,2026-11-25T18:48:20Z,tender
+"Houston, TX","Atlanta, GA",van,1680.0,789,2026-11-25T19:21:33Z,spot board
+"Dallas, TX","Houston, TX",reefer,830.0,239,2026-11-25T21:25:43Z,bid
+"Dallas, TX","Atlanta, GA",van,1630.0,781,2026-11-26T16:05:32Z,tender
+"Chicago, IL","Dallas, TX",van,1860.0,967,2026-11-26T16:29:56Z,bid
+"Houston, TX","Atlanta, GA",van,1400.0,789,2026-11-26T19:02:31Z,bid
+"Dallas, TX","Houston, TX",reefer,760.0,239,2026-11-26T22:43:47Z,spot board
+"Dallas, TX","Houston, TX",reefer,810.0,239,2026-11-26T23:03:05Z,tender
+"Houston, TX","Atlanta, GA",van,1740.0,789,2026-11-27T10:47:43Z,bid
+"Houston, TX","Atlanta, GA",van,1490.0,789,2026-11-27T11:51:59Z,bid
+"Dallas, TX","Atlanta, GA",van,1620.0,781,2026-11-27T12:27:15Z,bid
+"Dallas, TX","Atlanta, GA",van,1790.0,781,2026-11-27T22:47:20Z,spot board
+"Chicago, IL","Dallas, TX",van,1600.0,967,2026-11-28T03:21:27Z,tender
+"Dallas, TX","Houston, TX",reefer,840.0,239,2026-11-28T03:29:34Z,bid
+"Chicago, IL","Dallas, TX",van,1750.0,967,2026-11-28T07:29:09Z,bid
+"Dallas, TX","Atlanta, GA",van,1790.0,781,2026-11-29T01:37:58Z,bid
+"Houston, TX","Atlanta, GA",van,1380.0,789,2026-11-29T04:40:49Z,spot board
+"Houston, TX","Atlanta, GA",van,1670.0,789,2026-11-29T05:51:48Z,bid
+"Chicago, IL","Dallas, TX",van,1990.0,967,2026-11-29T23:30:29Z,tender
+"Chicago, IL","Dallas, TX",van,1900.0,967,2026-11-30T07:19:34Z,bid
+"Dallas, TX","Houston, TX",reefer,790.0,239,2026-12-01T03:29:45Z,tender
+"Chicago, IL","Dallas, TX",van,1900.0,967,2026-12-01T07:46:41Z,spot board
+"Houston, TX","Atlanta, GA",van,1540.0,789,2026-12-01T11:36:28Z,spot board
+"Dallas, TX","Atlanta, GA",van,1670.0,781,2026-12-01T12:32:05Z,tender
+"Dallas, TX","Atlanta, GA",van,1830.0,781,2026-12-01T16:21:30Z,spot board
+"Dallas, TX","Atlanta, GA",van,1650.0,781,2026-12-02T04:44:10Z,tender
+"Dallas, TX","Atlanta, GA",van,1740.0,781,2026-12-02T06:50:02Z,bid
+"Dallas, TX","Atlanta, GA",van,1790.0,781,2026-12-02T09:12:44Z,tender
+"Houston, TX","Atlanta, GA",van,1660.0,789,2026-12-02T11:50:19Z,bid
+"Dallas, TX","Houston, TX",reefer,820.0,239,2026-12-02T17:27:27Z,tender
+"Dallas, TX","Atlanta, GA",van,1770.0,781,2026-12-02T21:40:41Z,bid
+"Dallas, TX","Atlanta, GA",van,1620.0,781,2026-12-03T02:16:13Z,spot board
+"Chicago, IL","Dallas, TX",van,1960.0,967,2026-12-03T03:41:59Z,spot board
+"Dallas, TX","Houston, TX",reefer,850.0,239,2026-12-03T12:38:32Z,tender
+"Dallas, TX","Atlanta, GA",van,1760.0,781,2026-12-03T13:08:19Z,tender
+"Dallas, TX","Atlanta, GA",van,1820.0,781,2026-12-03T16:37:20Z,bid
+"Chicago, IL","Dallas, TX",van,1840.0,967,2026-12-03T18:22:41Z,bid
+"Dallas, TX","Atlanta, GA",van,1710.0,781,2026-12-03T23:22:51Z,bid
+"Dallas, TX","Atlanta, GA",van,1720.0,781,2026-12-04T05:11:43Z,tender
+"Dallas, TX","Houston, TX",reefer,760.0,239,2026-12-04T07:35:50Z,bid
+"Chicago, IL","Dallas, TX",van,1810.0,967,2026-12-04T08:04:22Z,tender
+"Dallas, TX","Atlanta, GA",van,1610.0,781,2026-12-04T19:26:14Z,spot board
+"Dallas, TX","Houston, TX",reefer,820.0,239,2026-12-05T03:42:11Z,spot board
+"Dallas, TX","Houston, TX",reefer,810.0,239,2026-12-05T09:28:18Z,bid
+"Chicago, IL","Dallas, TX",van,1760.0,967,2026-12-05T15:24:16Z,bid
+"Chicago, IL","Dallas, TX",van,1950.0,967,2026-12-05T20:38:44Z,tender
+"Chicago, IL","Dallas, TX",van,1910.0,967,2026-12-06T10:41:27Z,spot board
+"Dallas, TX","Atlanta, GA",van,1650.0,781,2026-12-06T11:36:42Z,spot board
+"Chicago, IL","Dallas, TX",van,1720.0,967,2026-12-07T02:35:56Z,tender
+"Dallas, TX","Atlanta, GA",van,1680.0,781,2026-12-07T11:32:27Z,bid
+"Dallas, TX","Atlanta, GA",van,16800,781,2026-12-07T18:00:00Z,bid
+"Chicago, IL","Dallas, TX",van,1760.0,967,2026-12-08T00:34:59Z,bid
+"Houston, TX","Atlanta, GA",van,1850.0,789,2026-12-08T01:29:17Z,bid
+"Dallas, TX","Houston, TX",reefer,830.0,239,2026-12-08T07:10:36Z,bid
+"Dallas, TX","Houston, TX",reefer,770.0,239,2026-12-08T09:24:03Z,spot board
+"Dallas, TX","Atlanta, GA",van,1740.0,781,2026-12-09T02:35:57Z,tender
+"Houston, TX","Atlanta, GA",van,1800.0,789,2026-12-09T03:14:22Z,spot board
+"Dallas, TX","Houston, TX",reefer,850.0,239,2026-12-09T05:53:56Z,tender
+"Dallas, TX","Atlanta, GA",van,1550.0,781,2026-12-09T06:25:35Z,tender
+"Dallas, TX","Atlanta, GA",van,1650.0,781,2026-12-09T07:04:25Z,tender
+"Chicago, IL","Atlanta, GA",van,1870.0,716,2026-12-09T09:25:33Z,tender
+"Chicago, IL","Dallas, TX",van,1870.0,967,2026-12-09T09:54:23Z,tender
+"Dallas, TX","Houston, TX",reefer,800.0,239,2026-12-09T12:13:47Z,bid
+"Dallas, TX","Atlanta, GA",van,168,781,2026-12-09T18:00:00Z,bid
+"Dallas, TX","Atlanta, GA",van,1730.0,781,2026-12-10T03:51:21Z,spot board
+"Houston, TX","Atlanta, GA",van,1690.0,789,2026-12-10T03:53:51Z,spot board
+"Chicago, IL","Dallas, TX",van,1760.0,967,2026-12-10T05:06:51Z,spot board
+"Dallas, TX","Atlanta, GA",van,1770.0,781,2026-12-10T05:49:57Z,tender
+"Dallas, TX","Atlanta, GA",van,1550.0,781,2026-12-10T06:35:10Z,spot board
+"Dallas, TX","Atlanta, GA",van,1570.0,781,2026-12-10T07:26:10Z,tender
+"Dallas, TX","Atlanta, GA",van,1770.0,781,2026-12-10T14:35:32Z,bid
+"Dallas, TX","Atlanta, GA",van,1780.0,781,2026-12-10T15:19:16Z,tender
+"Dallas, TX","Houston, TX",reefer,780.0,239,2026-12-10T18:52:42Z,bid
+"Houston, TX","Atlanta, GA",van,1690.0,789,2026-12-10T19:40:05Z,tender
+"Chicago, IL","Atlanta, GA",van,1770.0,716,2026-12-10T20:25:08Z,spot board
+"Dallas, TX","Houston, TX",reefer,840.0,239,2026-12-10T20:59:43Z,spot board
+"Dallas, TX","Atlanta, GA",van,1820.0,781,2026-12-11T01:10:33Z,bid
+"Houston, TX","Atlanta, GA",van,1640.0,789,2026-12-11T02:07:17Z,tender
+"Dallas, TX","Atlanta, GA",van,1740.0,781,2026-12-11T06:07:12Z,tender
+"Chicago, IL","Dallas, TX",van,1810.0,967,2026-12-11T10:47:12Z,tender
+"Dallas, TX","Atlanta, GA",van,1610.0,781,2026-12-11T11:02:27Z,bid
+"Houston, TX","Atlanta, GA",van,1570.0,789,2026-12-11T20:11:08Z,tender
+"Dallas, TX","Houston, TX",reefer,780.0,239,2026-12-11T23:13:31Z,tender
+"Dallas, TX","Houston, TX",reefer,790.0,239,2026-12-11T23:26:51Z,bid
+"Dallas, TX","Houston, TX",reefer,860.0,239,2026-12-12T06:05:23Z,bid
