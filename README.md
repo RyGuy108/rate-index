@@ -10,6 +10,35 @@ getting older. Two uses share one estimator:
 
 Standard library only. Python 3.9+.
 
+## See it run
+
+All output below is from running the CLI and API on the synthetic data in `examples/`, evaluated as of `2026-12-12T18:00:00Z`.
+
+![Terminal: freight rates for three lanes and a flagged carrier bid](docs/images/freight-cli.png)
+
+1. **Rate with a band:** Dallas to Atlanta has 47 quotes, so the rate comes with a tight 90% band.
+2. **Outliers dropped:** bids at $21.51/mi and $0.22/mi are left out by the robust z-score.
+3. **Thin lane:** Chicago to Atlanta has only 2 quotes, so it is blended with the IL to GA and all-van levels.
+4. **No quotes:** Fort Worth to Atlanta has none, so it falls back to the TX to GA state pair.
+5. **Bid check:** a $1,250 bid is 73% of the lane rate, gets flagged, and the command exits with code 1.
+
+![Terminal: H100 providers ranked by expected job cost](docs/images/gpu-cli.png)
+
+1. **Columns:** list price, interruptions per 100 hours, cost per useful hour after restarts and saves, and total job cost with a 90% band.
+2. **Cheapest spot:** neocloud-c is interrupted most often but still has the lowest expected cost for this job.
+3. **On-demand:** no interruptions, but about 4x the cost of the best spot option.
+4. **No saving needed:** with `--save-min 0` (a job that can pause), the save overhead drops out and every spot cost falls.
+
+![Terminal: the JSON API answering a quote, taking new loads, and re-quoting](docs/images/json-api.png)
+
+1. **Server:** `rate-index serve` loads the CSVs and keeps posted rows in `rates.db`.
+2. **Thin quote:** the Chicago to Atlanta lane starts with 2 quotes and borrowed levels.
+3. **Post loads:** two new loads are added with `POST /freight/quotes`.
+4. **Re-quote:** the same request now counts 4 quotes and the rate moves.
+5. **GPU ranking:** `GET /gpu/rank` returns the same order as the CLI.
+
+To reproduce: `pip install .`, `python examples/make_examples.py`, then the commands shown in each image (the API image uses a server on port 9140).
+
 ## How the estimate works
 
 For one key:
